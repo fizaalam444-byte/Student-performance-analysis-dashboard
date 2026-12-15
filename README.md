@@ -1,8 +1,8 @@
-#### *Student Performance Analysis Dashboard*
+# Student Performance Analysis Dashboard
 
 ##### 
 
-##### *Project Overview*
+# Project Overview
 
 
 
@@ -10,7 +10,7 @@
 
 
 
-##### *Dataset*
+# Dataset
 
 
 
@@ -19,7 +19,7 @@
 
 
 
-##### *Tools Used*
+# Tools Used
 
 
 
@@ -32,7 +32,7 @@
 
 
 
-##### *Analysis Performed*
+# Analysis Performed
 
 
 
@@ -76,7 +76,7 @@
 
 
 
-##### *Key Insights*
+# Key Insights
 
 
 
@@ -88,7 +88,7 @@
 
 
 
-##### *Files Included*
+# Files Included
 
 
 
@@ -100,9 +100,9 @@
 
 
 
-###### *Author*
+# Author
 
 
 
-###### *Fiza Alam.*
+Fiza Alam.
 
